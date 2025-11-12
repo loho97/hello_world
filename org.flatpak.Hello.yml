@@ -1,0 +1,8 @@
+id: org.flatpak.Hello
+runtime: org.gnome.Platform
+runtime-version: '49'
+sdk: org.gnome.Sdk
+command: hello
+modules:
+  - name: hello
+    buildsystem: autotools
